@@ -1,7 +1,14 @@
-export default function PerformancePage() {
+import performanceImg from "public/performance.jpg";
+import Hero from "@/components/hero";
+
+export default function Home() {
   return (
-    <div>
-      <h1>Welcome to Performance Page</h1>
-    </div>
+    <>
+      <Hero
+        imgData={performanceImg}
+        imgAlt="wielding"
+        title="We serve high performance applications"
+      />
+    </>
   );
 }
